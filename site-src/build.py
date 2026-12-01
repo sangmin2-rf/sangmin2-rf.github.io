@@ -301,7 +301,7 @@ def build_home():
 <h1>Sangmin Lee<span class='ko'>이상민</span></h1>
 <div class='bio'>{''.join(f'<p>{p}</p>' for p in ABOUT)}</div><div class='pills'>{pills}</div></div>
 <div class='portrait'><div class='frame'><img src='{PROFILE['photo']}' alt='Portrait of {PROFILE['name']}' width='354' height='472'></div>
-<div class='aff'>{logo('assets/logos/knu.jpg', 'Kyungpook National University', False)}<div class='t'><b>{PROFILE['lab']}</b>{PROFILE['dept']}<br>{PROFILE['univ']}</div></div></div>
+<div class='aff'>{logo('assets/logos/knu.png', 'Kyungpook National University', False)}<div class='t'><b>{PROFILE['lab']}</b>{PROFILE['dept']}<br>{PROFILE['univ']}</div></div></div>
 </section>"""
     themes = "".join(f"<div class='theme-item'><span class='num'>{i+1:02d}</span><h3>{esc(t)}</h3></div>" for i, (t, _) in enumerate(INTERESTS))
     glance = "".join(f"<div class='g'><div class='v'>{v}</div><div class='l'>{esc(l)}</div><div class='s'>{esc(s)}</div></div>" for v, l, s in stats())
@@ -380,12 +380,12 @@ def build_contact():
 <p>For research collaboration or questions, email is the best way to reach me.</p></div>
 <div class='contact'><div class='cbox'><dl>
 <div class='row'><dt>Email</dt><dd><a class='big' data-mail data-show data-u='{PROFILE['email_user']}' data-d='{PROFILE['email_domain']}' href='#'>{PROFILE['email_user']} [at] {PROFILE['email_domain']}</a></dd></div>
-<div class='row'><dt>Lab</dt><dd><a href='{PROFILE['lab_url']}' rel='noopener'>{PROFILE['lab']}</a> · Prof. Sangjo Choi</dd></div>
+<div class='row'><dt>Lab</dt><dd><a href='{PROFILE['lab_url']}' rel='noopener'>{PROFILE['lab']}</a> · <a href='https://scholar.google.com/citations?user=L6T7irMAAAAJ' rel='noopener'>Prof. Sangjo Choi</a></dd></div>
 <div class='row'><dt>Affiliation</dt><dd>{PROFILE['dept']}<br>{PROFILE['univ']}</dd></div>
 <div class='row'><dt>Office</dt><dd>{PROFILE['office']}</dd></div>
 <div class='row'><dt>Profiles</dt><dd><div class='pills' style='margin:0'>{links}</div></dd></div></dl></div>
 <div class='portrait' style='justify-self:stretch'><div class='frame'><img src='{PROFILE['photo']}' alt='Portrait of {PROFILE['name']}'></div>
-<div class='aff'>{logo('assets/logos/knu.jpg', 'Kyungpook National University', False)}<div class='t'><b>Kyungpook National University</b>Daegu, Republic of Korea</div></div></div></div></div>"""
+<div class='aff'>{logo('assets/logos/knu.png', 'Kyungpook National University', False)}<div class='t'><b>Kyungpook National University</b>Daegu, Republic of Korea</div></div></div></div></div>"""
     return page("contact.html", f"Contact — {PROFILE['name']}", "Contact information for Sangmin Lee, Kyungpook National University.", body, "contact.html")
 
 def plain_text():

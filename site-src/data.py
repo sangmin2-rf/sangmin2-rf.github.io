@@ -28,7 +28,7 @@ PROFILE = {
 
 ABOUT = [
     "I am a Ph.D. student in the School of Electronic and Electrical Engineering at Kyungpook National University (KNU), "
-    "advised by <a href='https://research.knu.ac.kr/en/persons/sangjo-choi/'>Prof. Sangjo Choi</a> in the "
+    "advised by <a href='https://scholar.google.com/citations?user=L6T7irMAAAAJ'>Prof. Sangjo Choi</a> in the "
     "<a href='https://playwave.knu.ac.kr/'>PLAYWAVE Lab</a>. I received the B.S. degree from the University of Ulsan in 2021 "
     "and the M.S. degree from KNU in 2024.",
     "My research focuses on controlling electromagnetic waves with metasurfaces and antenna arrays &mdash; from unit-cell design "
@@ -66,10 +66,10 @@ NEWS = [
 EDUCATION = [
     {"period": "2024.03 — Present", "degree": "Ph.D. in Electronic and Electrical Engineering",
      "school": "Kyungpook National University (KNU)", "url": "https://www.knu.ac.kr/", "place": "Daegu, Republic of Korea",
-     "advisor": ("Sangjo Choi", "https://research.knu.ac.kr/en/persons/sangjo-choi/"), "logo": "assets/logos/knu.jpg"},
+     "advisor": ("Sangjo Choi", "https://scholar.google.com/citations?user=L6T7irMAAAAJ"), "logo": "assets/logos/knu.png"},
     {"period": "2022.03 — 2024.02", "degree": "M.S. in Electronic and Electrical Engineering",
      "school": "Kyungpook National University (KNU)", "url": "https://www.knu.ac.kr/", "place": "Daegu, Republic of Korea",
-     "advisor": ("Sangjo Choi", "https://research.knu.ac.kr/en/persons/sangjo-choi/"), "logo": "assets/logos/knu.jpg"},
+     "advisor": ("Sangjo Choi", "https://scholar.google.com/citations?user=L6T7irMAAAAJ"), "logo": "assets/logos/knu.png"},
     {"period": "2014.03 — 2021.08", "degree": "B.S. in Electrical, Electronics and Computer Engineering",
      "school": "University of Ulsan", "url": "https://www.ulsan.ac.kr/", "place": "Ulsan, Republic of Korea",
      "advisor": None, "logo": "assets/logos/ulsan.png"},
