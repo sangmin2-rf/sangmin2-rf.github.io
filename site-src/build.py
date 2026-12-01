@@ -301,7 +301,7 @@ def build_home():
 <h1>Sangmin Lee<span class='ko'>이상민</span></h1>
 <div class='bio'>{''.join(f'<p>{p}</p>' for p in ABOUT)}</div><div class='pills'>{pills}</div></div>
 <div class='portrait'><div class='frame'><img src='{PROFILE['photo']}' alt='Portrait of {PROFILE['name']}' width='354' height='472'></div>
-<div class='aff'>{logo('assets/logos/knu.png', 'Kyungpook National University', False)}<div class='t'><b>{PROFILE['lab']}</b>{PROFILE['dept']}<br>{PROFILE['univ']}</div></div></div>
+<div class='aff'>{logo('assets/logos/playwave.png', 'PLAYWAVE Lab', False)}<div class='t'><b>{PROFILE['lab']}</b>{PROFILE['dept']}<br>{PROFILE['univ']}</div></div></div>
 </section>"""
     themes = "".join(f"<div class='theme-item'><span class='num'>{i+1:02d}</span><h3>{esc(t)}</h3></div>" for i, (t, _) in enumerate(INTERESTS))
     glance = "".join(f"<div class='g'><div class='v'>{v}</div><div class='l'>{esc(l)}</div><div class='s'>{esc(s)}</div></div>" for v, l, s in stats())
